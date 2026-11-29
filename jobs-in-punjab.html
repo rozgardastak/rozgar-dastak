@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en-PK">
 <head>
+<script>
+(function () {
+  var host = window.location.hostname;
+  var path = window.location.pathname;
+  if (host === "rozgardastak.github.io" && path.indexOf("/rozgar-dastak") === 0) {
+    var cleanPath = path.replace(/^\/rozgar-dastak/, "") || "/";
+    window.location.replace("https://rozgar-dastak.pages.dev" + cleanPath + window.location.search + window.location.hash);
+  }
+})();
+</script>
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jobs in Punjab Pakistan 2026 | Government & Private Jobs - Rozgar Dastak</title><meta name="description" content="Search jobs in Punjab, Pakistan, including government, private, banking and remote opportunities. Find official recruitment portals and vacancy guidance for Punjab cities.">
 <meta name="keywords" content="jobs in Punjab, Punjab jobs 2026, government jobs Punjab, private jobs Punjab, Rozgar Dastak">
