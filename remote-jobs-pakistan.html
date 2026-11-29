@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en-PK">
 <head>
+<script>
+(function () {
+  var host = window.location.hostname;
+  var path = window.location.pathname;
+  if (host === "rozgardastak.github.io" && path.indexOf("/rozgar-dastak") === 0) {
+    var cleanPath = path.replace(/^\/rozgar-dastak/, "") || "/";
+    window.location.replace("https://rozgar-dastak.pages.dev" + cleanPath + window.location.search + window.location.hash);
+  }
+})();
+</script>
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Remote Jobs in Pakistan 2026 | Work From Home Jobs - Rozgar Dastak</title>
 <meta name="description" content="Explore remote and work-from-home jobs open to applicants in Pakistan. Browse nationwide and province-wise opportunities with employer application links.">
