@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en-PK">
 <head>
+<script>
+(function () {
+  var host = window.location.hostname;
+  var path = window.location.pathname;
+  if (host === "rozgardastak.github.io" && path.indexOf("/rozgar-dastak") === 0) {
+    var cleanPath = path.replace(/^\/rozgar-dastak/, "") || "/";
+    window.location.replace("https://rozgar-dastak.pages.dev" + cleanPath + window.location.search + window.location.hash);
+  }
+})();
+</script>
+
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Private Jobs in Pakistan 2026 | Company-Wise Vacancies - Rozgar Dastak</title>
 <meta name="description" content="Find private company jobs in Pakistan by province and employer. Check current vacancies, qualifications, closing dates and direct employer application links on Rozgar Dastak.">
