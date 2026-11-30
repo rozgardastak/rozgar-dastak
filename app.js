@@ -119,16 +119,7 @@ function renderJobs() {
           (isPostal ? 'Application Instructions' : 'Apply online') + ' <span>↗</span></a>'
         : '<span class="apply-pending">Application link not available</span>';
 
-    const typeText = String(job.job_type || '').toLowerCase() + ' ' + String(job.organization || '').toLowerCase();
-    const visual = /bank|finance/.test(typeText)
-      ? ['https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=360&q=75','Banking career']
-      : /remote|online|work from home/.test(typeText + ' ' + String(job.location || '').toLowerCase())
-        ? ['https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=360&q=75','Remote work']
-        : /private|corporate/.test(typeText)
-          ? ['https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=360&q=75','Private sector']
-          : ['https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=360&q=75','Public service'];
     return `<article class="job-card compact-job">
-      <div class="job-thumb"><img src="${visual[0]}" alt="${visual[1]}" loading="lazy"><span>RD</span></div>
       <div class="job-main">
         <div class="job-card-top"><span class="job-tag">${escapeHTML(job.job_type || 'Job Vacancy')}</span><span class="job-number">VACANCY ${String(index + 1).padStart(2, '0')}</span></div>
         <h3>${escapeHTML(job.title || 'Position announced')}</h3>
