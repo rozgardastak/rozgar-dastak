@@ -210,3 +210,10 @@ footer{background:#f7f9fb}
 .search-wrap form{border-top-color:#35a879!important}.category-grid>a:hover{border-color:#8cc9aa!important}
 .job-card{border-left-color:#176b55!important}.pill.active,.pill:hover{background:#18352d!important;border-color:#18352d!important}
 footer{background:#f6faf7!important}
+
+/* Visual career photo panels: warmer, more human and editorial */
+.career-visuals{max-width:1360px;margin:0 auto;padding:65px 7% 20px;display:grid;grid-template-columns:1.05fr 1fr 1fr;gap:18px;align-items:stretch}
+.career-visual-intro{padding:25px 18px 25px 0;display:flex;flex-direction:column;justify-content:center}.career-visual-intro h2{font:800 clamp(32px,3.5vw,45px)/1.13 Manrope;letter-spacing:-1.8px;color:#18352d;margin:16px 0}.career-visual-intro h2 em{font-style:normal;color:#176b55}.career-visual-intro p{font-size:16px;line-height:1.8;color:#536a7e;max-width:330px}
+.career-photo{height:300px;position:relative;display:block;overflow:hidden;border-radius:9px;background:#1c382d;box-shadow:0 8px 22px #18352d12}.career-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}.career-photo:hover img{transform:scale(1.05)}.career-photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0d1b2410 15%,#102b23c9 100%)}.career-photo-label{position:absolute;bottom:0;left:0;right:0;padding:23px;color:#fff;display:flex;flex-direction:column;gap:6px}.career-photo-label small{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#d4e9df}.career-photo-label b{font:800 20px Manrope}.career-photo-label i{font-style:normal;font-size:13px;font-weight:700;color:#b9e7ce;margin-top:4px}
+@media(max-width:900px){.career-visuals{grid-template-columns:1fr 1fr}.career-visual-intro{grid-column:1/-1;padding:15px 0 5px}.career-photo{height:260px}}
+@media(max-width:650px){.career-visuals{grid-template-columns:1fr;padding:35px 5% 10px;gap:13px}.career-visual-intro h2{font-size:34px}.career-visual-intro p{font-size:14px}.career-photo{height:225px}.career-photo-label{padding:18px}.career-photo-label b{font-size:18px}}
