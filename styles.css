@@ -217,3 +217,11 @@ footer{background:#f6faf7!important}
 .career-photo{height:300px;position:relative;display:block;overflow:hidden;border-radius:9px;background:#1c382d;box-shadow:0 8px 22px #18352d12}.career-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}.career-photo:hover img{transform:scale(1.05)}.career-photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0d1b2410 15%,#102b23c9 100%)}.career-photo-label{position:absolute;bottom:0;left:0;right:0;padding:23px;color:#fff;display:flex;flex-direction:column;gap:6px}.career-photo-label small{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#d4e9df}.career-photo-label b{font:800 20px Manrope}.career-photo-label i{font-style:normal;font-size:13px;font-weight:700;color:#b9e7ce;margin-top:4px}
 @media(max-width:900px){.career-visuals{grid-template-columns:1fr 1fr}.career-visual-intro{grid-column:1/-1;padding:15px 0 5px}.career-photo{height:260px}}
 @media(max-width:650px){.career-visuals{grid-template-columns:1fr;padding:35px 5% 10px;gap:13px}.career-visual-intro h2{font-size:34px}.career-visual-intro p{font-size:14px}.career-photo{height:225px}.career-photo-label{padding:18px}.career-photo-label b{font-size:18px}}
+
+/* Job listing photo thumbnails and brand marks */
+.compact-job{grid-template-columns:104px minmax(0,1fr) auto;align-items:center;gap:22px}
+.job-thumb{height:108px;width:104px;position:relative;overflow:hidden;border-radius:7px;background:#18352d;box-shadow:0 5px 15px #18352d18}
+.job-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.job-thumb span{position:absolute;left:8px;bottom:8px;background:#176b55;color:#fff;border:1px solid #ffffff80;border-radius:5px;padding:4px 6px;font-size:10px;font-weight:900;letter-spacing:.4px}
+.compact-job .job-main{min-width:0}.compact-job .job-action{align-self:center}
+@media(max-width:650px){.compact-job{grid-template-columns:76px minmax(0,1fr);gap:13px;align-items:start}.job-thumb{width:76px;height:84px}.compact-job .job-main{min-width:0}.compact-job .job-action{grid-column:1/-1;width:100%}}
