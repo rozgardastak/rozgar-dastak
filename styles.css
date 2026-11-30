@@ -225,3 +225,10 @@ footer{background:#f6faf7!important}
 .job-thumb span{position:absolute;left:8px;bottom:8px;background:#176b55;color:#fff;border:1px solid #ffffff80;border-radius:5px;padding:4px 6px;font-size:10px;font-weight:900;letter-spacing:.4px}
 .compact-job .job-main{min-width:0}.compact-job .job-action{align-self:center}
 @media(max-width:650px){.job-thumb{width:76px;height:84px}.compact-job .job-main{min-width:0}.compact-job .job-action{grid-column:1/-1;width:100%}}
+
+
+/* Premium RD monogram: make both R and D unmistakable */
+.brand-mark{width:66px!important;height:66px!important;flex:0 0 66px!important;border-radius:19px!important;background:linear-gradient(145deg,#176b55 0%,#0b382b 72%,#08291f 100%)!important;border:1.5px solid #d8b45e!important;box-shadow:0 8px 22px #0b382b40,inset 0 1px 0 #ffffff45!important;transform:none!important;overflow:hidden}
+.brand-mark svg{width:58px!important;height:58px!important;filter:drop-shadow(0 2px 2px #061d16a0)}
+.brand-mark i{width:7px!important;height:7px!important;right:7px!important;top:7px!important;background:#ffe3a0!important;box-shadow:0 0 0 3px #ffe3a033!important}
+@media(max-width:650px){.brand-mark{width:48px!important;height:48px!important;flex-basis:48px!important;border-radius:14px!important}.brand-mark svg{width:43px!important;height:43px!important}}
