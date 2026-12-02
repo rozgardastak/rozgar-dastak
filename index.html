@@ -62,7 +62,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261202-brand2" />
+  <link rel="stylesheet" href="styles.css?v=20261202-brand3" />
+<style id="rd-unified-brand">
+/* Single Rozgar Dastak logo on every job card, header and footer */
+.brand-mark{border-radius:50%!important;border:2px solid #d9b44e!important;overflow:hidden!important}
+.brand-mark img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
+.footer-brand .brand-mark{width:60px!important;height:60px!important;flex-basis:60px!important}
+.job-card{grid-template-columns:64px minmax(0,1fr) auto!important;gap:16px!important}
+.job-card:before{content:"";display:block;width:58px;height:58px;border-radius:50%;border:2px solid #d9b44e;background:#073d2b url('/logo.svg') center/contain no-repeat;box-shadow:0 5px 14px #052b1e25;grid-column:1;grid-row:1}
+.job-card .job-main{grid-column:2;grid-row:1}
+.job-card .job-action{grid-column:3;grid-row:1}
+@media(max-width:900px){.job-card{grid-template-columns:54px minmax(0,1fr)!important}.job-card:before{width:50px;height:50px}.job-card .job-main{grid-column:2;grid-row:1}.job-card .job-action{grid-column:2;grid-row:2;justify-self:start}}
+@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important;flex-basis:46px!important}.footer-brand .brand-mark{width:46px!important;height:46px!important;flex-basis:46px!important}.job-card{grid-template-columns:42px minmax(0,1fr)!important;gap:10px!important;padding:17px 13px!important}.job-card:before{width:40px;height:40px}.job-card .job-main{grid-column:2;grid-row:1}.job-card .job-action{grid-column:1/-1;grid-row:2;width:100%}.job-card .job-action .apply-btn{width:100%}}
+</style>
 </head>
 <body>
   <div class="top-strip"><div><span class="top-live"></span> PAKISTAN CAREER & JOB PORTAL</div><div>Government · Private · Remote Opportunities</div></div><header class="site-header">
@@ -117,6 +129,6 @@
     <section class="about-band" id="about"><div><div class="eyebrow">A CLEARER WAY FORWARD</div><h2>A better way to find<br><em>your next opportunity.</em></h2></div><p>Rozgar Dastak ka maqsad job seekers ko relevant opportunities, seedhi application links aur zaroori details aik jagah dena hai.</p></section>
   </main>
   <footer><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true" style="display:grid;place-items:center;width:60px;height:60px;flex:0 0 60px;border-radius:50%;background:linear-gradient(145deg,#075a38,#032b20);border:2px solid #d9b44e;box-shadow:0 6px 16px #052b1e38;overflow:hidden"><img src="/logo.svg" alt="" width="60" height="60" style="display:block;width:100%;height:100%;object-fit:contain;padding:1px"></span><span>Rozgar <b>Dastak</b><small>OPPORTUNITIES THAT MOVE YOU</small></span></a><div class="footer-credit"><strong>CEO: Haroon Rasheed</strong><small>© <span id="year"></span> Rozgar Dastak. Verify every vacancy from its official source.</small></div></footer>
-  <script src="app.js?v=20261202-brand2"></script>
+  <script src="app.js?v=20261202-brand3"></script>
 </body>
 </html>
