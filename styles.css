@@ -232,3 +232,7 @@ footer{background:#f6faf7!important}
 .brand-mark svg{width:58px!important;height:58px!important;filter:drop-shadow(0 2px 2px #061d16a0)}
 .brand-mark i{width:7px!important;height:7px!important;right:7px!important;top:7px!important;background:#ffe3a0!important;box-shadow:0 0 0 3px #ffe3a033!important}
 @media(max-width:650px){.brand-mark{width:48px!important;height:48px!important;flex-basis:48px!important;border-radius:14px!important}.brand-mark svg{width:43px!important;height:43px!important}}
+
+/* Shared logo asset used by the header, footer and job sections */
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;padding:2px}
+.footer-brand .brand-mark img{padding:1px}
