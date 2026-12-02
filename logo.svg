@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Rozgar Dastak">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Rozgar Dastak RD jobs portal logo</title>
+<desc id="desc">Emerald and gold circular emblem with a briefcase, RD monogram and an upward career arrow.</desc>
 <defs>
-  <linearGradient id="g" x1="12%" y1="5%" x2="88%" y2="100%"><stop offset="0" stop-color="#258b68"/><stop offset="1" stop-color="#0c4938"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe8a3"/><stop offset="1" stop-color="#d8a83d"/></linearGradient>
-  <filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#082e22" flood-opacity=".28"/></filter>
+ <linearGradient id="emerald" x1="24" y1="12" x2="224" y2="244" gradientUnits="userSpaceOnUse"><stop stop-color="#13865b"/><stop offset=".48" stop-color="#075238"/><stop offset="1" stop-color="#032b20"/></linearGradient>
+ <linearGradient id="gold" x1="34" y1="20" x2="221" y2="231" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0b4"/><stop offset=".35" stop-color="#e7c46b"/><stop offset=".72" stop-color="#c79635"/><stop offset="1" stop-color="#ffdf83"/></linearGradient>
+ <linearGradient id="white" x1="60" y1="70" x2="196" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#dceee5"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#001b12" flood-opacity=".42"/></filter>
 </defs>
-<path d="M64 7 111 24v37c0 29-17 48-47 60C34 109 17 90 17 61V24Z" fill="url(#g)" stroke="url(#gold)" stroke-width="4" filter="url(#s)"/>
-<path d="M31 34 64 22l33 12v27c0 21-12 35-33 45C43 96 31 82 31 61Z" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/>
-<text x="64" y="73" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" letter-spacing="-4" fill="#fff">RD</text>
-<path d="m78 91 18-17m-1 0h-11m11 0v11" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M43 85h23" stroke="#f8dfa0" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+<circle cx="128" cy="128" r="119" fill="#032b20" stroke="url(#gold)" stroke-width="7" filter="url(#shadow)"/>
+<circle cx="128" cy="128" r="105" fill="url(#emerald)" stroke="#ffffff" stroke-opacity=".34" stroke-width="2"/>
+<circle cx="128" cy="128" r="96" fill="none" stroke="url(#gold)" stroke-opacity=".48" stroke-width="1.5"/>
+<path d="M94 64v-8c0-7 5-12 12-12h44c7 0 12 5 12 12v8" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+<rect x="78" y="62" width="100" height="52" rx="10" fill="url(#white)" stroke="#f3d887" stroke-width="3"/>
+<path d="M78 82h100" stroke="#0a6040" stroke-width="6"/>
+<rect x="116" y="76" width="24" height="14" rx="3" fill="#0a6040" stroke="#e9c96f" stroke-width="2"/>
+<path d="M62 174 105 128h28l-17 22 56-18-13 25-58 23-19-6-20 16Z" fill="#e7bd5d" opacity=".98"/>
+<text x="119" y="183" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="75" font-weight="900" letter-spacing="-9" fill="url(#white)">R</text>
+<text x="161" y="183" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="75" font-weight="900" letter-spacing="-8" fill="url(#gold)">D</text>
+<path d="m157 208 34-33m-2 0h-19m21 0v19" fill="none" stroke="#ffe7a0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 204c17 18 42 29 69 29" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="3" stroke-linecap="round"/>
 </svg>
