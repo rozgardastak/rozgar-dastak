@@ -238,3 +238,13 @@ footer{background:#f6faf7!important}
 .footer-brand .brand-mark img{padding:1px}
 
 @media(min-width:651px){.footer-brand .brand-mark{width:43px!important;height:43px!important;flex-basis:43px!important}.footer-brand .brand-mark img{padding:1px}}
+
+/* One unified premium Rozgar Dastak identity everywhere */
+.brand-mark{width:60px!important;height:60px!important;flex:0 0 60px!important;border-radius:50%!important;background:linear-gradient(145deg,#075a38,#032b20)!important;border:2px solid #d9b44e!important;box-shadow:0 6px 16px #052b1e38!important;border-bottom:2px solid #d9b44e!important;overflow:hidden!important;padding:0!important}
+.brand-mark img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;padding:0!important}
+.footer-brand .brand-mark{width:48px!important;height:48px!important;flex-basis:48px!important}
+.job-card{grid-template-columns:66px minmax(0,1fr) auto!important;gap:18px!important}
+.job-card-brand{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#075a38,#032b20);border:2px solid #d9b44e;box-shadow:0 5px 14px #052b1e25;overflow:hidden;align-self:start}
+.job-card-brand img{width:100%;height:100%;object-fit:contain;display:block}
+@media(max-width:900px){.job-card{grid-template-columns:56px minmax(0,1fr)!important;gap:13px!important}.job-card-brand{width:52px;height:52px}.job-card .job-action{grid-column:2;justify-self:start}}
+@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important;flex-basis:46px!important}.footer-brand .brand-mark{width:42px!important;height:42px!important;flex-basis:42px!important}.job-card{grid-template-columns:44px minmax(0,1fr)!important;gap:10px!important;padding:17px 13px!important}.job-card-brand{width:42px;height:42px}.job-card .job-action{grid-column:1/-1;width:100%}.job-card .job-action .apply-btn{width:100%}}
