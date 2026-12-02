@@ -120,6 +120,7 @@ function renderJobs() {
         : '<span class="apply-pending">Application link not available</span>';
 
     return `<article class="job-card compact-job">
+      <div class="job-card-brand" aria-label="Rozgar Dastak"><img src="/logo.svg?v=20261202-logo2" alt="Rozgar Dastak logo" width="60" height="60" loading="lazy" decoding="async"></div>
       <div class="job-main">
         <div class="job-card-top"><span class="job-tag">${escapeHTML(job.job_type || 'Job Vacancy')}</span><span class="job-number">VACANCY ${String(index + 1).padStart(2, '0')}</span></div>
         <h3>${escapeHTML(job.title || 'Position announced')}</h3>
