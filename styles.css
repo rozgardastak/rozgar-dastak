@@ -236,3 +236,5 @@ footer{background:#f6faf7!important}
 /* Shared logo asset used by the header, footer and job sections */
 .brand-mark img{display:block;width:100%;height:100%;object-fit:contain;padding:2px}
 .footer-brand .brand-mark img{padding:1px}
+
+@media(min-width:651px){.footer-brand .brand-mark{width:43px!important;height:43px!important;flex-basis:43px!important}.footer-brand .brand-mark img{padding:1px}}
