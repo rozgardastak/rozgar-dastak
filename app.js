@@ -1,6 +1,6 @@
 // Rozgar Dastak — job listings powered by Supabase
 const SUPABASE_URL = 'https://veyshvtjyeioobkchjju.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_nfGM7PpeTLTJZEaqN7evpA_QDEJNc8u';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZleXNodnRqeWVpb29ia2Noamp1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU3MDIwMjEsImV4cCI6MjExMTI3ODAyMX0.ZvcN3QUp35fFPnH8tirImgaoGCeujb1kLo2czxJ9jrs';
 
 let allJobs = [];
 let activeCategory = 'All';
