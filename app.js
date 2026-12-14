@@ -152,7 +152,7 @@ const JOBS_CACHE_MAX_AGE = 6 * 60 * 60 * 1000;
 function readCachedJobs() {
   try {
     const cached = JSON.parse(localStorage.getItem(JOBS_CACHE_KEY) || 'null');
-    return cached && Array.isArray(cached.jobs) ? cached.jobs : null;
+    return cached && Array.isArray(cached.jobs) ? cached : null;
   } catch (_) {
     return null;
   }
@@ -194,7 +194,7 @@ async function requestJobs() {
 
 async function loadJobs() {
   const cached = readCachedJobs();
-  if (cached && cached.jobs.length >= 0) {
+  if (cached && Array.isArray(cached.jobs)) {
     allJobs = cached.jobs;
     renderJobs();
     count.textContent += ' · saved copy';
