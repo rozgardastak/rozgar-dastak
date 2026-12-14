@@ -146,29 +146,77 @@ function renderJobs() {
   }
 }
 
-async function loadJobs() {
+const JOBS_CACHE_KEY = 'rd_jobs_cache_v2';
+const JOBS_CACHE_MAX_AGE = 6 * 60 * 60 * 1000;
+
+function readCachedJobs() {
   try {
-    const columns = 'id,title,organization,department,job_type,location,province,education,last_date,apply_link,description,is_active,created_at';
-    const endpoint = SUPABASE_URL + '/rest/v1/jobs?select=' + encodeURIComponent(columns) +
-      '&is_active=eq.true&order=created_at.desc&limit=1000';
-    const response = await fetch(endpoint, {
-      method: 'GET',
-      headers: {
-        apikey: SUPABASE_ANON_KEY,
-        Authorization: 'Bearer ' + SUPABASE_ANON_KEY
-      },
-      cache: 'no-store'
-    });
-    if (!response.ok) {
-      const detail = await response.text();
-      throw new Error('Supabase API ' + response.status + ': ' + detail.slice(0, 250));
+    const cached = JSON.parse(localStorage.getItem(JOBS_CACHE_KEY) || 'null');
+    return cached && Array.isArray(cached.jobs) ? cached.jobs : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function requestJobs() {
+  const columns = 'id,title,organization,department,job_type,location,province,education,last_date,apply_link,description,is_active,created_at';
+  const endpoint = SUPABASE_URL + '/rest/v1/jobs?select=' + encodeURIComponent(columns) +
+    '&is_active=eq.true&order=created_at.desc&limit=1000';
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    try {
+      const response = await fetch(endpoint, {
+        method: 'GET',
+        headers: {
+          apikey: SUPABASE_ANON_KEY,
+          Authorization: 'Bearer ' + SUPABASE_ANON_KEY
+        },
+        signal: controller.signal
+      });
+      if (!response.ok) {
+        const detail = await response.text();
+        throw new Error('Supabase API ' + response.status + ': ' + detail.slice(0, 180));
+      }
+      const data = await response.json();
+      if (!Array.isArray(data)) throw new Error('Unexpected jobs response');
+      return data;
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 500 * (attempt + 1)));
+    } finally {
+      clearTimeout(timeout);
     }
-    const data = await response.json();
-    allJobs = Array.isArray(data) ? data : [];
+  }
+  throw lastError || new Error('Jobs request failed');
+}
+
+async function loadJobs() {
+  const cached = readCachedJobs();
+  if (cached && cached.jobs.length >= 0) {
+    allJobs = cached.jobs;
     renderJobs();
+    count.textContent += ' · saved copy';
+  }
+
+  try {
+    const data = await requestJobs();
+    allJobs = data;
+    renderJobs();
+    try {
+      localStorage.setItem(JOBS_CACHE_KEY, JSON.stringify({ savedAt: Date.now(), jobs: data }));
+    } catch (_) {
+      // Storage may be unavailable or full; live listings still work.
+    }
   } catch (error) {
-    count.textContent = 'Jobs temporarily unavailable';
-    list.innerHTML = '<div class="empty-state"><strong>Jobs could not be loaded</strong><span>Please refresh the page in a moment.</span></div>';
+    if (cached) {
+      renderJobs();
+      count.textContent += ' · connection issue, showing saved listings';
+    } else {
+      count.textContent = 'Jobs temporarily unavailable';
+      list.innerHTML = '<div class="empty-state"><strong>Jobs could not be loaded right now</strong><span>Saved listings are not available on this device. Please try again shortly.</span></div>';
+    }
     console.error('Rozgar Dastak jobs error:', error);
   }
 }
