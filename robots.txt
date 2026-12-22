@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rozgar-dastak.pages.dev/sitemap.xml
+Sitemap: https://rozgardastak.github.io/rozgar-dastak/sitemap.xml
